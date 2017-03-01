@@ -3,7 +3,7 @@ From the cesium-bower directory.
 ```
 npm install
 gulp release --tag "X.XX"
-gulp minifyRelease --tag "X.XX"
+gulp minifiedRelease --tag "X.XX"
 ```
 
 The release gulp tasks will: 
